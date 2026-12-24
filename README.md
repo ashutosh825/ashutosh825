@@ -55,9 +55,6 @@ I'm a Computer Science Engineering student at VIT Bhopal University, interested 
   <a href="https://github.com/ashutosh825?tab=repositories"><img height="165" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=ashutosh825&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github&amp;include_all_commits=true"/></a>
   <a href="https://github.com/ashutosh825"><img height="165" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=ashutosh825&amp;theme=github-dark-blue&amp;hide_border=true"/></a>
 </div>
-<div align="center">
-  <a href="https://github.com/ashutosh825"><img alt="GitHub contribution activity graph" width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ashutosh825&amp;theme=github-compact&amp;hide_border=true&amp;area=true&amp;custom_title=Contribution%20activity"/></a>
-</div>
 
 <div align="center">
   <sub>Always curious. Always learning. One commit at a time.</sub>
