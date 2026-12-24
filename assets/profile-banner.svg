@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" role="img" aria-labelledby="title desc">
+  <title id="title">Ashutosh Kumar Singh — Computer Science Engineering Student</title>
+  <desc id="desc">A navy-blue developer portfolio banner with cyan circuitry and a minimalist terminal-inspired design.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101C30"/>
+      <stop offset="1" stop-color="#162C47"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#45D5E8"/>
+      <stop offset="1" stop-color="#7A9BFF"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#8FB2DF" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="230" rx="16" fill="url(#bg)"/>
+  <rect width="960" height="230" rx="16" fill="url(#grid)"/>
+  <rect x="0" y="0" width="7" height="230" rx="3.5" fill="url(#accent)"/>
+  <g fill="none" stroke="#6DB7E2" stroke-opacity=".27" stroke-width="1.5">
+    <path d="M755 0v35h55v40h150M805 230v-40h86v-33h69M960 36h-45v27h-29M702 230v-32h45v-32h45"/>
+    <circle cx="810" cy="75" r="3" fill="#64D4E7"/>
+    <circle cx="891" cy="190" r="3" fill="#64D4E7"/>
+    <circle cx="747" cy="166" r="3" fill="#64D4E7"/>
+  </g>
+  <g transform="translate(50 38)">
+    <circle cx="5" cy="6" r="5" fill="#45D5E8"/>
+    <text x="18" y="10" fill="#A6B9D1" font-family="Consolas,monospace" font-size="13" font-weight="600" letter-spacing="1.6">HELLO, WORLD!</text>
+    <text x="0" y="66" fill="#F1F5FC" font-family="Segoe UI,Arial,sans-serif" font-size="43" font-weight="700" letter-spacing="-1">Ashutosh Kumar Singh</text>
+    <text x="1" y="101" fill="#7DDCEB" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="500">Computer Science Engineering Student</text>
+    <rect x="1" y="125" width="76" height="3" rx="1.5" fill="url(#accent)"/>
+    <text x="1" y="155" fill="#B8C7DA" font-family="Segoe UI,Arial,sans-serif" font-size="16">Building useful software. Learning how systems work.</text>
+  </g>
+  <g transform="translate(796 84)">
+    <rect width="112" height="80" rx="10" fill="#0E192B" stroke="#507B9D" stroke-opacity=".7"/>
+    <path d="M0 18h112" stroke="#507B9D" stroke-opacity=".5"/>
+    <circle cx="10" cy="9" r="2.2" fill="#F18E9A"/><circle cx="19" cy="9" r="2.2" fill="#EAC77B"/><circle cx="28" cy="9" r="2.2" fill="#63D6B1"/>
+    <path d="m25 31 15 12-15 12m35 0h23" fill="none" stroke="#7DDCEB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
