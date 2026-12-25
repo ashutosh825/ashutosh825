@@ -10,7 +10,7 @@
 
 I'm a Computer Science Engineering student at VIT Bhopal University, interested in software development, databases, problem-solving and cloud computing. I enjoy turning practical problems into software and exploring the engineering behind the systems we use every day.
 
-- **Building:** Solar Ledger, a solar energy and electricity bill management platform.
+- **Building:** Electricity Bill Tracker, an electricity bill management platform for households with or without solar installations.
 - **Exploring:** database internals, data structures, algorithms and cloud architecture.
 - **Interested in:** software engineering, machine learning and practical automation.
 
@@ -18,7 +18,7 @@ I'm a Computer Science Engineering student at VIT Bhopal University, interested 
 
 | Project | Description | Technologies |
 | :--- | :--- | :--- |
-| ☀️ **[Solar Ledger](https://github.com/ashutosh825/electricity-bill-tracker)** | A responsive solar net-metering dashboard with bill PDF extraction, energy analytics, surplus tracking and savings estimation. | JavaScript · Vite · Supabase |
+| ⚡ **[Electricity Bill Tracker](https://github.com/ashutosh825/electricity-bill-tracker)** | A responsive electricity billing dashboard with bill PDF extraction, usage and cost analytics, configurable tariffs, and optional solar net-metering and savings tracking. | JavaScript · Vite · Supabase |
 | 🗄️ **[MiniDB](https://github.com/ashutosh825/miniDB)** | A relational database engine built in Python, featuring a custom SQL lexer, parser, query executor, hash indexing and JSON persistence. | Python · SQL |
 | 🎓 **[Student Performance Analyzer](https://github.com/ashutosh825/student-performance-analyzer)** | An end-to-end regression project with reproducible model evaluation and an interactive Streamlit interface, using synthetic student data. | Python · scikit-learn · Streamlit |
 | 🧩 **[DSA in Python](https://github.com/ashutosh825/DSA-Python)** | A collection of data structure and algorithm implementations for strengthening problem-solving skills. | Python · DSA |
