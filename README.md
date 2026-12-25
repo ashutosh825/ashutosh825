@@ -20,6 +20,7 @@ I'm a Computer Science Engineering student at VIT Bhopal University, interested 
 | :--- | :--- | :--- |
 | ☀️ **[Solar Ledger](https://github.com/ashutosh825/electricity-bill-tracker)** | A responsive solar net-metering dashboard with bill PDF extraction, energy analytics, surplus tracking and savings estimation. | JavaScript · Vite · Supabase |
 | 🗄️ **[MiniDB](https://github.com/ashutosh825/miniDB)** | A relational database engine built in Python, featuring a custom SQL lexer, parser, query executor, hash indexing and JSON persistence. | Python · SQL |
+| 🎓 **[Student Performance Analyzer](https://github.com/ashutosh825/student-performance-analyzer)** | An end-to-end regression project with reproducible model evaluation and an interactive Streamlit interface, using synthetic student data. | Python · scikit-learn · Streamlit |
 | 🧩 **[DSA in Python](https://github.com/ashutosh825/DSA-Python)** | A collection of data structure and algorithm implementations for strengthening problem-solving skills. | Python · DSA |
 
 ## Technologies
