@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./assets/profile-banner.svg" alt="Ashutosh Kumar Singh — Computer Science Engineering Student" width="100%" />
   <br/><br/>
-  <a href="https://github.com/ashutosh825/resume/blob/main/Resume.pdf"><img alt="Resume" src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-View%20PDF-1D4ED8?style=for-the-badge&logo=readthedocs&logoColor=white"/></a>
+  <a href="https://github.com/ashutosh825/ashutosh825/blob/main/assets/Resume.pdf"><img alt="Resume" src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-View%20PDF-1D4ED8?style=for-the-badge&logo=readthedocs&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/ashutosh-kumar-singh-b429a9287/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://github.com/ashutosh825?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/GitHub-Projects-24292F?style=for-the-badge&logo=github&logoColor=white"/></a>
 </div>
