@@ -1,0 +1,33 @@
+name: Refresh profile statistics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 0,12 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/stats.yml']
+permissions:
+  contents: write
+concurrency: profile-stats
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: readme-tools/github-readme-stats-action@724e3a28206c2467298299ee29ae20bde310a383
+        with:
+          card: stats
+          options: username=ashutosh825&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true
+          path: assets/stats.svg
+          fail_on_error: true
+          token: ${{ github.token }}
+      - name: Publish valid card
+        run: |
+          grep -q '<svg' assets/stats.svg
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/stats.svg
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh profile statistics'
+          git push
