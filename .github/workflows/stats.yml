@@ -2,7 +2,7 @@ name: Refresh profile statistics
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 0,12 * * *'
+    - cron: '17 * * * *'
   push:
     branches: [main]
     paths: ['.github/workflows/stats.yml']
@@ -15,19 +15,32 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - uses: readme-tools/github-readme-stats-action@724e3a28206c2467298299ee29ae20bde310a383
+      - id: stats
+        continue-on-error: true
+        uses: readme-tools/github-readme-stats-action@724e3a28206c2467298299ee29ae20bde310a383
         with:
           card: stats
           options: username=ashutosh825&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true
           path: assets/stats.svg
           fail_on_error: true
           token: ${{ github.token }}
-      - name: Publish valid card
+      - name: Fetch hourly streak
+        id: streak
+        continue-on-error: true
         run: |
-          grep -q '<svg' assets/stats.svg
+          curl -fsSL --retry 2 --max-time 30 "https://streak-stats.demolab.com/?user=ashutosh825&theme=github-dark-blue&hide_border=true&v=$(date -u +%Y%m%d%H)" -o "$RUNNER_TEMP/streak.svg"
+          python -c 'import sys,xml.etree.ElementTree as ET; root=ET.parse(sys.argv[1]).getroot(); assert root.tag=="{http://www.w3.org/2000/svg}svg" and "Current Streak" in "".join(root.itertext())' "$RUNNER_TEMP/streak.svg"
+          cp "$RUNNER_TEMP/streak.svg" assets/streak.svg
+      - name: Publish successful cards
+        run: |
+          if [[ "${{ steps.stats.outcome }}" == success ]]; then git add assets/stats.svg; fi
+          if [[ "${{ steps.streak.outcome }}" == success ]]; then git add assets/streak.svg; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/stats.svg
           git diff --cached --quiet && exit 0
           git commit -m 'Refresh profile statistics'
           git push
+
+      - name: Report refresh errors
+        if: steps.stats.outcome != 'success' || steps.streak.outcome != 'success'
+        run: exit 1
