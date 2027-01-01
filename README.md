@@ -53,7 +53,7 @@ I'm a Computer Science Engineering student at VIT Bhopal University, interested 
 
 <div align="center">
   <a href="https://github.com/ashutosh825?tab=repositories"><img height="165" alt="GitHub statistics" src="./assets/stats.svg"/></a>
-  <a href="https://github.com/ashutosh825"><img height="165" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=ashutosh825&amp;theme=github-dark-blue&amp;hide_border=true"/></a>
+  <a href="https://github.com/ashutosh825"><img height="165" alt="GitHub contribution streak" src="./assets/streak.svg"/></a>
 </div>
 
 <div align="center">
